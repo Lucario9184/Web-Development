@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+	<style>
+	    #box {
+				width: 400px;
+				height: 400px;
+				background-color: #fff;
+				border: 1px solid black;
+				border-radius: 50%;
+			}
+		.bt {
+			    color: darkorange;
+				width: 100px;
+				height: 40px;
+				display: inline-block;
+				margin-top: 20px;
+				text-align: center;
+			}
+		.bt1 {
+		background-color: red;
+		}
+		.bt2 {
+		background-color: blue;
+		}
+		.bt3 {
+		background-color: white;
+		}
+	</style>
+</head>
+<body>
+	<div id="box"></div>
+	<button class="bt1 bt" onclick="document.getElementById('box').style.backgroundColor='red'"> To Red</button>
+	<button class="bt2 bt" onclick="document.getElementById('box').style.backgroundColor='blue'"> To Blue</button>
+	<button class="bt3 bt" onclick="document.getElementById('box').style.backgroundColor='white'"> Default</button>
+</body>
+</html>
