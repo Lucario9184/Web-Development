@@ -41,6 +41,13 @@
 
             let result = null; // Null = intentional absence of a value
             console.log(result);
+
+            const a = Symbol("id");
+            const b = Symbol("id");
+            
+            console.log(a === b);              // false (always unique)
+            console.log(typeof a);             // "symbol"
+            console.log(a.description);        // "id"           
         </script>
     </body>
 </html>
